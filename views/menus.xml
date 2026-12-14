@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="fabricq_suite.menu_invest" model="ir.ui.menu">
+        <field name="action" ref="fabricq_investment_project_action"/>
+    </record>
+    <menuitem id="menu_fabricq_investment_project" name="Investīciju projekti" parent="fabricq_suite.menu_invest" action="fabricq_investment_project_action" sequence="10"/>
+</odoo>

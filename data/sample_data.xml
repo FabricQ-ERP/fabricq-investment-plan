@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <record id="sample_fabricq_investment_project_1" model="fabricq.investment.project">
+        <field name="name">Maģistrālā ūdensvada rekonstrukcija</field>
+        <field name="code">INV-01</field>
+        <field name="year_from">2027</field>
+        <field name="year_to">2029</field>
+        <field name="budget">4800000</field>
+        <field name="funding">eu</field>
+        <field name="state">approved</field>
+    </record>
+    <record id="sample_fabricq_investment_project_2" model="fabricq.investment.project">
+        <field name="name">Notekūdeņu attīrīšanas iekārtu modernizācija</field>
+        <field name="code">INV-02</field>
+        <field name="year_from">2027</field>
+        <field name="year_to">2028</field>
+        <field name="budget">2350000</field>
+        <field name="funding">mixed</field>
+        <field name="state">planned</field>
+    </record>
+</odoo>
